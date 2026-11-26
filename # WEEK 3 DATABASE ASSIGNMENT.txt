@@ -1,0 +1,48 @@
+# WEEK 3 DATABASE ASSIGNMENT
+
+**Name:** Mahamud Abdi
+**Subject:** Database Management
+**Topic:** SQL Transactions and Aggregate Functions
+
+### Question 1: Create a Student Table
+
+```sql
+CREATE TABLE student (
+    id INT PRIMARY KEY,
+    fullName VARCHAR(100),
+    age INT
+);
+```
+
+### Question 2: Insert at Least 3 Records
+
+```sql
+INSERT INTO student (id, fullName, age)
+VALUES
+(1, 'Amiir Abdi', 20),
+(2, 'Mahamud Abdi', 21),
+(3, 'Abdiwali Abdi', 22);
+```
+
+### Question 3: Update Student Age
+
+```sql
+UPDATE student
+SET age = 20
+WHERE id = 2;
+```
+
+### Verify the Results
+
+```sql
+SELECT * FROM student;
+```
+
+**Expected Output:**
+
+| id | fullName      | age |
+| -- | ------------- | --: |
+| 1  | Amiir Abdi    |  20 |
+| 2  | Mahamud Abdi  |  20 |
+| 3  | Abdiwali Abdi |  22 |
+
